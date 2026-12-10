@@ -6,7 +6,7 @@ type InternalInputProps = {
   max: number
   value: number
   step?: number
-  inputRef: React.RefObject<HTMLInputElement>
+  inputRef: React.RefObject<HTMLInputElement | null>
   onChange: (val: number) => void
   style?: React.CSSProperties
 }

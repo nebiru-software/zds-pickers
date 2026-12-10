@@ -147,7 +147,7 @@ type TextProps = Partial<HTMLOrSVGElement> & {
   maxWidth?: number
   transform?: string
   text: string
-  textAnchor?: React.CSSProperties['textAnchor']
+  textAnchor?: React.SVGAttributes<SVGTextElement>['textAnchor']
   verticalAnchor?: 'start' | 'middle' | 'end'
   x?: number
   y?: number

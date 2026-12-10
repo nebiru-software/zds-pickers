@@ -11,7 +11,7 @@ const getSize = (el: HTMLDivElement | null) =>
         height: 0,
       }
 
-const useComponentSize = (ref: React.RefObject<HTMLDivElement>) => {
+const useComponentSize = (ref: React.RefObject<HTMLDivElement | null>) => {
   const [componentSize, setComponentSize] = useState(
     getSize(ref ? ref.current : null),
   )
